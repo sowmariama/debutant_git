@@ -1,3 +1,4 @@
 "# Mes note git " 
 "une ligne ajoute" 
 "ajouter quelque chose " 
+"conflit .... " 
